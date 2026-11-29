@@ -17,6 +17,7 @@ struct CheckpointAlertsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView(viewModel: viewModel)
+                .tint(.facebookBlue)
                 .onAppear {
                     Task { await viewModel.requestNotificationPermissionIfNeeded() }
                 }

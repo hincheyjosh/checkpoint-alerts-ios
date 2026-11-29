@@ -135,13 +135,15 @@ struct SettingsView: View {
             }
 
             Section {
-                Text("Checkpoint Alerts v1.0, Tennessee only for now")
+                Text("Checkpoint Alerts v1.1, Tennessee only for now")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .center)
                 MadeWithLoveFooter()
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Color.appBackground)
         .navigationTitle("Settings")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

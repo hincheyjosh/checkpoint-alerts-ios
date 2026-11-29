@@ -1,11 +1,13 @@
 # Checkpoint Alerts — iOS
 
-Native iOS (Swift/SwiftUI) port of the Android Checkpoint Alerts app, v1.0.
+Native iOS (Swift/SwiftUI) port of the Android Checkpoint Alerts app, v1.1.
 Same app, same data, same rules: it reads the official Tennessee Highway
 Patrol monthly checkpoint PDF on tn.gov and warns you the day before and
 the day a checkpoint happens in your area. Tennessee only for now.
 
-## Features (mirrors Android v1.3.5)
+## Features (mirrors Android v1.3.6)
+
+- Color scheme (v1.1): Facebook blue #1877F2 highlights in both modes. Dark mode: black background, dark gray #242526 boxes, white text. Light mode: white background, light gray #F0F2F5 boxes, black text. Follows the system light/dark setting.
 
 - Official THP list only, current month + next month, fetched with browser
   headers (tn.gov blocks bare automated fetches). Sobriety and license

@@ -44,6 +44,8 @@ struct DetailView: View {
                 MadeWithLoveFooter()
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Color.appBackground)
         .navigationTitle("Checkpoint details")
         .navigationBarTitleDisplayMode(.inline)
     }

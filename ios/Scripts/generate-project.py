@@ -26,6 +26,7 @@ APP_SOURCES = [
     ("CheckpointAlerts/Views", [
         "ContentView.swift", "HomeView.swift", "DetailView.swift",
         "SettingsView.swift", "FooterView.swift", "CannabisLeaf.swift",
+        "AppColors.swift",
     ]),
 ]
 APP_RESOURCES = [
@@ -239,11 +240,11 @@ def main():
     app_debug = config("Debug", [
         ("ASSETCATALOG_COMPILER_APPICON_NAME", "AppIcon"),
         ("CODE_SIGN_STYLE", "Automatic"),
-        ("CURRENT_PROJECT_VERSION", "1"),
+        ("CURRENT_PROJECT_VERSION", "2"),
         ("INFOPLIST_FILE", '"CheckpointAlerts/Info.plist"'),
         ("IPHONEOS_DEPLOYMENT_TARGET", "16.0"),
         ("LD_RUNPATH_SEARCH_PATHS", '("$(inherited)", "@executable_path/Frameworks")'),
-        ("MARKETING_VERSION", "1.0"),
+        ("MARKETING_VERSION", "1.1"),
         ("PRODUCT_BUNDLE_IDENTIFIER", "com.checkpointalerts.app"),
         ("PRODUCT_NAME", '"$(TARGET_NAME)"'),
         ("SWIFT_VERSION", "5.0"),
@@ -252,11 +253,11 @@ def main():
     app_release = config("Release", [
         ("ASSETCATALOG_COMPILER_APPICON_NAME", "AppIcon"),
         ("CODE_SIGN_STYLE", "Automatic"),
-        ("CURRENT_PROJECT_VERSION", "1"),
+        ("CURRENT_PROJECT_VERSION", "2"),
         ("INFOPLIST_FILE", '"CheckpointAlerts/Info.plist"'),
         ("IPHONEOS_DEPLOYMENT_TARGET", "16.0"),
         ("LD_RUNPATH_SEARCH_PATHS", '("$(inherited)", "@executable_path/Frameworks")'),
-        ("MARKETING_VERSION", "1.0"),
+        ("MARKETING_VERSION", "1.1"),
         ("PRODUCT_BUNDLE_IDENTIFIER", "com.checkpointalerts.app"),
         ("PRODUCT_NAME", '"$(TARGET_NAME)"'),
         ("SWIFT_VERSION", "5.0"),

@@ -69,6 +69,7 @@ struct HomeView: View {
                             .buttonStyle(.borderedProminent)
                     }
                     .padding(.vertical, 4)
+                    .listRowBackground(Color.cardBackground)
                 }
             }
 
@@ -91,6 +92,7 @@ struct HomeView: View {
                     Button("Change", action: onOpenSettings)
                 }
                 .padding(.vertical, 4)
+                .listRowBackground(Color.cardBackground)
             }
 
             if !today.isEmpty {
@@ -125,7 +127,7 @@ struct HomeView: View {
                                 .padding(.vertical, 6)
                                 .background(
                                     uiState.showAll
-                                        ? Color.accentColor.opacity(0.2)
+                                        ? Color.facebookBlue.opacity(0.2)
                                         : Color.secondary.opacity(0.12),
                                     in: Capsule()
                                 )
@@ -133,6 +135,7 @@ struct HomeView: View {
                         .buttonStyle(.plain)
                     }
                 }
+                .listRowBackground(Color.cardBackground)
                 if today.isEmpty && upcoming.isEmpty {
                     VStack(spacing: 8) {
                         Image(systemName: "info.circle")
@@ -146,6 +149,7 @@ struct HomeView: View {
                     }
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 24)
+                    .listRowBackground(Color.cardBackground)
                 } else {
                     ForEach(upcoming) { checkpoint in
                         CheckpointRow(checkpoint: checkpoint, highlight: false)
@@ -172,6 +176,8 @@ struct HomeView: View {
                 MadeWithLoveFooter()
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(Color.appBackground)
         .navigationTitle("Checkpoint Alerts")
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
@@ -224,7 +230,7 @@ struct CheckpointRow: View {
                 .foregroundStyle(.secondary)
         }
         .padding(.vertical, 4)
-        .listRowBackground(highlight ? Color.accentColor.opacity(0.12) : nil)
+        .listRowBackground(highlight ? Color.facebookBlue.opacity(0.18) : Color.cardBackground)
     }
 }
 
@@ -240,9 +246,9 @@ struct TypeBadge: View {
             .background(
                 type == .sobriety
                     ? Color.red.opacity(0.18)
-                    : Color.secondary.opacity(0.18),
+                    : Color.facebookBlue.opacity(0.18),
                 in: RoundedRectangle(cornerRadius: 8)
             )
-            .foregroundStyle(type == .sobriety ? .red : .secondary)
+            .foregroundStyle(type == .sobriety ? .red : .facebookBlue)
     }
 }
